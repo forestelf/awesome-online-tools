@@ -2283,6 +2283,14 @@
     "featured": false
   },
   {
+    "name": "Banquet Table Capacity Calculator",
+    "url": "https://seatingchartplan.com/free-tools/table-capacity-calculator",
+    "description": "Calculate banquet table counts, chair totals, and room spacing for 60-inch rounds, 72-inch rounds, and rectangular tables by guest count.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
